@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12">
+<title>Viral Hub 💋 | Telegram Communities</title>
+<style>
+:root{--bg:#080a11;--panel:#111522;--panel2:#171d2d;--text:#f6f7fb;--muted:#929bb0;--blue:#2698ff;--pink:#ff4f9a;--line:rgba(255,255,255,.09);--green:#37d69a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#172b4d 0,transparent 48%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,textarea{font:inherit}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.5px;font-size:19px}.logo{height:40px;width:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#258eff,#a04cff);box-shadow:0 8px 25px #258eff35;font-size:20px}
+.navright{display:flex;align-items:center;gap:18px}.status{font-size:12px;color:#8ef0c6;border:1px solid #37d69a45;background:#37d69a12;padding:7px 11px;border-radius:99px}.admin-open{border:1px solid var(--line);background:#ffffff0a;color:#dce5f5;padding:10px 14px;border-radius:11px;cursor:pointer}
+.hero{text-align:center;padding:82px 0 55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #379cff45;background:#268fff12;color:#8ecaff;border-radius:99px;padding:8px 13px;font-size:11px;font-weight:800;letter-spacing:1.3px}.eyedot{height:7px;width:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-3.5px;margin:23px 0 17px;font-weight:900}.gradient{background:linear-gradient(95deg,#fff 10%,#81c5ff 48%,#ff79b4 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:16px;line-height:1.7;max-width:570px;margin:0 auto}.hero-actions{display:flex;justify-content:center;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:13px 20px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(110deg,#168dff,#536dff);color:white;box-shadow:0 9px 26px #168dff35}.secondary{background:#ffffff0b;border:1px solid var(--line);color:#e9edf7}
+.stats{display:flex;justify-content:center;gap:36px;margin:42px 0 0}.stat strong{display:block;font-size:21px}.stat span{font-size:11px;color:var(--muted);letter-spacing:.8px;text-transform:uppercase}
+.section{padding:30px 0 90px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section-head h2{font-size:27px;letter-spacing:-1px;margin:0 0 7px}.section-head p{color:var(--muted);font-size:13px;margin:0}.count{color:#a9cfff;background:#268fff17;border:1px solid #268fff35;padding:7px 11px;border-radius:99px;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.channel{background:linear-gradient(145deg,#151b2b,#0f1320);border:1px solid var(--line);border-radius:19px;padding:19px;position:relative;overflow:hidden;transition:.22s}.channel:hover{transform:translateY(-4px);border-color:#389eff65;box-shadow:0 15px 40px #0005}.channel:before{content:"";position:absolute;width:130px;height:130px;right:-65px;top:-70px;background:#278fff18;filter:blur(15px);border-radius:50%}.channel-top{display:flex;align-items:center;gap:13px;position:relative}.channel-icon{height:52px;width:52px;border-radius:16px;background:linear-gradient(135deg,#183e68,#244f89);display:grid;place-items:center;font-size:23px;flex:none}.channel h3{margin:0 0 5px;font-size:16px}.channel small{color:#9ca8bd;font-size:11px}.tag{margin-left:auto;color:#80c6ff;background:#268fff17;border:1px solid #268fff35;padding:5px 8px;border-radius:7px;font-size:10px;font-weight:800}.channel p{color:var(--muted);font-size:13px;line-height:1.55;min-height:40px;margin:17px 0}.join{width:100%;padding:11px;border-radius:10px;background:#168dff18;border:1px solid #268fff55;color:#91ceff;font-weight:800;cursor:pointer}.join:hover{background:#168dff;color:white}.empty{grid-column:1/-1;text-align:center;padding:45px 20px;border:1px dashed #ffffff25;border-radius:18px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#7e899e;font-size:12px;text-align:center}
+.modal{position:fixed;inset:0;background:#03050bdc;backdrop-filter:blur(10px);z-index:5;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.dialog{width:min(560px,100%);max-height:90vh;overflow:auto;background:#111725;border:1px solid #ffffff20;border-radius:20px;padding:22px;box-shadow:0 30px 90px #0009}.dialog-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.dialog h2{font-size:20px;margin:0}.close{border:0;background:#ffffff12;color:white;border-radius:9px;width:34px;height:34px;cursor:pointer}.field{display:grid;gap:7px;margin:13px 0}.field label{font-size:12px;color:#b4bfd1;font-weight:700}.field input,.field textarea{width:100%;background:#090e19;border:1px solid #ffffff20;color:white;border-radius:10px;padding:12px;outline:none}.field input:focus,.field textarea:focus{border-color:#278fff}.field textarea{min-height:75px;resize:vertical}.form-actions{display:flex;gap:10px;margin-top:16px}.form-actions .btn{flex:1}.admin-list{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}.admin-item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.admin-item span{flex:1}.delete{background:#ff4f9a18;border:1px solid #ff4f9a44;color:#ff8fba;padding:7px 10px;border-radius:8px;cursor:pointer}.hint{color:#8995aa;font-size:11px;line-height:1.5;margin-top:12px}.hidden{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.hero{padding-top:65px}.stats{gap:22px}}@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}nav{height:66px}.brand{font-size:16px}.logo{height:36px;width:36px}.status{display:none}.hero{padding:58px 0 42px}h1{letter-spacing:-2px}.hero p{font-size:14px}.stats{gap:18px}.stat strong{font-size:18px}.stat span{font-size:9px}.grid{grid-template-columns:1fr}.section-head h2{font-size:23px}.section{padding-bottom:65px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+ <a class="brand" href="#"><span class="logo">💋</span><span>VIRAL HUB</span></a>
+ <div class="navright"><span class="status">● COMMUNITY ONLINE</span><button class="admin-open" id="adminOpen">Admin Login</button></div>
+</nav>
+</header>
+<main>
+<section class="hero wrap">
+ <div class="eyebrow"><span class="eyedot"></span> YOUR TELEGRAM DESTINATION</div>
+ <h1>Discover your next<br><span class="gradient">favourite channel.</span></h1>
+ <p>Find your community, explore fresh content and join the Telegram channels you love — all in one place.</p>
+ <div class="hero-actions"><a class="btn primary" href="#channels">Explore Channels <span>↗</span></a><a class="btn secondary" href="#about">About Viral Hub</a></div>
+ <div class="stats"><div class="stat"><strong id="channelCount">0</strong><span>Channels</span></div><div class="stat"><strong>24/7</strong><span>Access</span></div><div class="stat"><strong>One tap</strong><span>To join</span></div></div>
+</section>
+<section class="section wrap" id="channels">
+ <div class="section-head"><div><h2>Explore Channels</h2><p>Choose a channel and join directly on Telegram.</p></div><span class="count" id="channelLabel">0 channels</span></div>
+ <div class="grid" id="channelGrid"></div>
+</section>
+</main>
+<footer id="about"><div class="wrap">© <span id="year"></span> Viral Hub 💋 · Find your people on Telegram.</div></footer>
+
+<div class="modal" id="loginModal"><div class="dialog">
+ <div class="dialog-head"><h2>Admin Login</h2><button class="close" data-close="loginModal">✕</button></div>
+ <div class="field"><label>ADMIN PASSWORD</label><input id="password" type="password" placeholder="Enter admin password"></div>
+ <button class="btn primary" style="width:100%" id="loginBtn">Unlock Admin Panel</button>
+ <p class="hint">Demo password: <b>change-me-123</b>. This front-end demo is not secure for a public production website.</p>
+</div></div>
+<div class="modal" id="adminModal"><div class="dialog">
+ <div class="dialog-head"><h2>Manage Channels</h2><button class="close" data-close="adminModal">✕</button></div>
+ <div class="field"><label>CHANNEL NAME</label><input id="cName" placeholder="e.g. Viral Updates"></div>
+ <div class="field"><label>SHORT DESCRIPTION</label><textarea id="cDesc" placeholder="Tell visitors what this channel is about"></textarea></div>
+ <div class="field"><label>TELEGRAM INVITE / CHANNEL URL</label><input id="cUrl" placeholder="https://t.me/yourchannel"></div>
+ <div class="field"><label>CATEGORY TAG (OPTIONAL)</label><input id="cTag" placeholder="e.g. UPDATES"></div>
+ <button class="btn primary" style="width:100%" id="addBtn">＋ Add Channel</button>
+ <div class="admin-list"><b style="font-size:13px">Existing channels</b><div id="adminList"></div></div>
+ <p class="hint">Changes are saved in this browser only. For a real multi-device admin panel, connect a secure backend/database and replace the demo login.</p>
+ <button class="btn secondary" style="width:100%;margin-top:12px" id="logoutBtn">Log out</button>
+</div></div>
+<script>
+const KEY='viralhub_channels_v1';
+const starter=[
+ {id:1,name:'Viral Updates',desc:'Get the latest updates and hand-picked content in one place.',url:'https://t.me/',tag:'UPDATES'},
+ {id:2,name:'Community Hub',desc:'Connect with members, share ideas and be part of the community.',url:'https://t.me/',tag:'COMMUNITY'},
+ {id:3,name:'Exclusive Feed',desc:'Discover more content and updates from the Viral Hub network.',url:'https://t.me/',tag:'FEATURED'}
+];
+let channels=JSON.parse(localStorage.getItem(KEY)||'null')||starter;
+let loggedIn=false;
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem(KEY,JSON.stringify(channels));render()}
+function safe(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function validTelegram(url){try{const u=new URL(url);return (u.protocol==='https:'||u.protocol==='http:')&&(u.hostname==='t.me'||u.hostname==='telegram.me'||u.hostname==='www.t.me')}catch{return false}}
+function render(){
+ $('channelCount').textContent=channels.length;$('channelLabel').textContent=channels.length+' channel'+(channels.length===1?'':'s');
+ $('channelGrid').innerHTML=channels.length?channels.map(c=>`<article class="channel"><div class="channel-top"><div class="channel-icon">✈️</div><div><h3>${safe(c.name)}</h3><small>Telegram Channel</small></div>${c.tag?`<span class="tag">${safe(c.tag)}</span>`:''}</div><p>${safe(c.desc)}</p><button class="join" data-join="${c.id}">Join on Telegram&nbsp; ↗</button></article>`).join(''):'<div class="empty">No channels added yet. Check back soon.</div>';
+ $('adminList').innerHTML=channels.length?channels.map(c=>`<div class="admin-item"><span>${safe(c.name)}</span><button class="delete" data-delete="${c.id}">Remove</button></div>`).join(''):'<p class="hint">No channels yet.</p>';
+}
+function show(id){$(id).classList.add('show')}function hide(id){$(id).classList.remove('show')}
+$('adminOpen').onclick=()=>show('loginModal');
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>hide(b.dataset.close));
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)hide(m.id)}));
+$('loginBtn').onclick=()=>{if($('password').value==='change-me-123'){loggedIn=true;$('password').value='';hide('loginModal');show('adminModal')}else alert('Incorrect password')};
+$('addBtn').onclick=()=>{const name=$('cName').value.trim(),desc=$('cDesc').value.trim(),url=$('cUrl').value.trim(),tag=$('cTag').value.trim().toUpperCase();if(!name||!desc||!url){alert('Please fill in channel name, description and Telegram URL.');return}if(!validTelegram(url)){alert('Please enter a valid Telegram link, such as https://t.me/channelname');return}channels.push({id:Date.now(),name,desc,url,tag});['cName','cDesc','cUrl','cTag'].forEach(id=>$(id).value='');save()};
+$('adminList').onclick=e=>{const b=e.target.closest('[data-delete]');if(!b)return;if(confirm('Remove this channel?')){channels=channels.filter(c=>c.id!==Number(b.dataset.delete));save()}};
+$('channelGrid').onclick=e=>{const b=e.target.closest('[data-join]');if(!b)return;const c=channels.find(x=>x.id===Number(b.dataset.join));if(c&&validTelegram(c.url))window.open(c.url,'_blank','noopener,noreferrer')};
+$('logoutBtn').onclick=()=>{loggedIn=false;hide('adminModal')};
+$('year').textContent=new Date().getFullYear();render();
+</script>
+</body></html>
